@@ -1,6 +1,6 @@
 {
   "name": "arionpay-telegram-bot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sell digital items in Telegram, paid in crypto through ArionPay straight to your own wallet.",
   "type": "module",
   "private": true,

@@ -59,3 +59,7 @@ The bot then listens on `PORT` (default 8080) at `/arionpay/webhook` and every i
 - An item is sent only when ArionPay confirms the full payment for that order, in the same currency and amount. A payment that is not exact goes to **Payment Radar** in your ArionPay dashboard, where you decide; if you accept it, the bot delivers.
 - A test invoice never delivers while the bot is in live mode, and a live one never in test mode.
 - The bot sends ArionPay only the item name, price and an order number, plus the Telegram chat id in the invoice data so the right person gets the item.
+
+## Changes
+
+- **1.0.1**: in test mode, paid test invoices are delivered again. Since ArionPay 2.0.78 their webhooks carry `"test": true`, and the bot took them for "Send test webhook" events and ignored them.
